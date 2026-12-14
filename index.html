@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Послушать отрывки треков POCHTI и посмотреть расписание релизов.">
+<meta name="theme-color" content="#0d1015">
+<title>POCHTI — Релизы</title>
+<style>
+:root{color-scheme:dark;--ink:#edf1f7;--muted:#a5afbf;--line:#303743;--cold:#c9def7;--bg:#0d1015}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid var(--cold);outline-offset:5px}img{display:block;width:100%;object-fit:cover}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;font-weight:400}
+.wrap{width:min(1240px,calc(100% - 96px));margin-inline:auto}.top{border-bottom:1px solid var(--line);background:#0d1015}.nav{display:flex;align-items:center;justify-content:space-between;min-height:68px}.brand{letter-spacing:.22em;font-size:16px}.nav div{display:flex;gap:32px;color:var(--muted);font-size:14px}.nav a:hover,.schedule a:hover{color:var(--cold)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#161d29;min-height:560px;display:flex;align-items:center}.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1}.hero:before{left:32%;background:var(--hero-art) center 34%/cover no-repeat}.hero:after{background:linear-gradient(90deg,#0d111a 5%,#0d111a 30%,#10172435 61%,transparent),linear-gradient(0deg,var(--bg),transparent 26%)}.hero-inner{padding-block:95px}.hero p{color:#c1ccd9;margin-bottom:15px;font-size:15px;letter-spacing:.1em;text-transform:uppercase}.hero h1{font-size:clamp(65px,13vw,175px);letter-spacing:-.075em;font-weight:300;line-height:.95;margin-left:-.055em}.cta{display:inline-flex;margin-top:36px;padding:11px 20px;border:1px solid #b6c7dc80;border-radius:40px;background:#1724379c}.cta:hover{background:#304157}
+section{padding-block:78px;scroll-margin-top:20px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:28px}.section-head h2{font-size:clamp(37px,6vw,66px);letter-spacing:-.06em}.meta,time{color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 20px}.card{min-width:0;scroll-margin-top:22px}.art{position:relative;overflow:hidden;border-radius:8px;background:#1b2230;aspect-ratio:1;isolation:isolate}.art img{aspect-ratio:1;transition:transform .35s ease}.art:after{content:"";position:absolute;inset:54% 0 0;background:linear-gradient(transparent,#080a0ec7);pointer-events:none}.card:hover img{transform:scale(1.035)}.play{position:absolute;z-index:1;right:12px;bottom:12px;width:50px;height:50px;border:1px solid #e4eff960;border-radius:50%;background:#101722cc;display:grid;place-items:center;backdrop-filter:blur(12px)}.play:hover,.play[aria-pressed=true]{background:var(--cold);color:#101722}.play:before{content:"";border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:11px solid currentColor;margin-left:3px}.play[aria-pressed=true]:before{height:14px;width:10px;border:0;border-inline:3px solid currentColor;margin:0}.progress{position:absolute;z-index:2;bottom:0;left:0;width:100%;height:3px;accent-color:var(--cold);border:0}.progress::-webkit-progress-bar{background:transparent}.progress::-webkit-progress-value{background:var(--cold)}.progress::-moz-progress-bar{background:var(--cold)}.card h3{font-size:clamp(18px,2vw,24px);overflow-wrap:anywhere;margin:14px 0 7px;letter-spacing:-.025em}.card-meta{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.presave{display:inline-flex;align-items:center;min-height:44px;max-width:100%;padding:6px 13px;border:1px solid #49576a;border-radius:24px;color:var(--cold);font-size:14px}.presave:hover{background:#202d40}.error{color:#ffb8b6;font-size:14px}.error:empty{display:none}
+.schedule{border-top:1px solid var(--line);padding-top:58px}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:17px 0;vertical-align:top;border-bottom:1px solid var(--line)}th{font-weight:400;color:var(--muted);font-size:14px}td:first-child,th:first-child{width:clamp(135px,26%,295px);padding-right:20px}.titles{display:flex;flex-wrap:wrap;gap:6px 24px}footer{padding-block:24px 38px;color:var(--muted);font-size:14px}
+@media(max-width:960px){.wrap{width:calc(100% - 56px)}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.nav div{gap:16px}.hero{min-height:clamp(450px,115vw,600px);align-items:flex-end}.hero-inner{padding-block:38px}.hero:before{left:0;background-position:center 25%}.hero:after{background:linear-gradient(0deg,var(--bg) 0%,#0f141dbf 24%,transparent 65%)}.hero .cta{margin-top:24px}section{padding-block:48px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 12px}.section-head{align-items:start;flex-direction:column;gap:6px}.titles{display:grid;gap:6px}}
+@media(max-width:350px){.wrap{width:calc(100% - 28px)}.nav div{gap:10px}.hero h1{font-size:clamp(52px,19vw,65px)}td:first-child,th:first-child{width:42%;padding-right:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+
+<script src="releases.js" defer></script><script src="player.js" defer></script>
+</head>
+<body>
+<header class="top" id="top"><nav class="nav wrap" aria-label="Навигация"><a class="brand" href="#top">POCHTI</a><div><a href="#releases">Релизы</a><a href="#schedule">Расписание</a></div></nav></header>
+<main>
+<div class="hero" style="--hero-art:url('asset-hero.webp')"><div class="wrap hero-inner"><p>Релизы</p><h1>POCHTI</h1><a class="cta" href="#releases">Слушать отрывки</a></div></div>
+<section id="releases" class="wrap"><div class="section-head"><h2>Треки</h2></div><div id="tracks" class="grid"></div></section>
+<section id="schedule" class="wrap schedule"><div class="section-head"><h2>Расписание релизов</h2></div><table aria-label="Расписание релизов"><thead><tr><th scope="col">Дата</th><th scope="col">Треки</th></tr></thead><tbody id="dates"></tbody></table></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top">POCHTI</a></footer>
+
+</body>
+</html>
