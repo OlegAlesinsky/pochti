@@ -1,6 +1,11 @@
 const tracks = window.releases;
 const formatter = new Intl.DateTimeFormat('ru-RU', { dateStyle: 'long', timeZone: 'UTC' });
 const dateLabel = date => date ? formatter.format(new Date(date)).replace(/\s*г\.$/, '') : 'Без даты';
+// The published schedule follows Yekaterinburg calendar dates.
+const todayParts = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Yekaterinburg', year: 'numeric', month: '2-digit', day: '2-digit'
+}).formatToParts(new Date()).map(({ type, value }) => [type, value]));
+const today = [todayParts.year, todayParts.month, todayParts.day].join('-');
 const dates = new Map();
 const player = new Audio();
 let current;
@@ -72,7 +77,7 @@ for (const release of [...tracks].sort((a, b) => (a.date || '9999').localeCompar
   const meta = add(details, date ? 'time' : 'p', 'meta', dateLabel(date));
   if (date) meta.dateTime = date;
   if (typeof presave === 'string' && /^https:\/\//i.test(presave)) {
-    const link = add(details, 'a', 'presave', 'Пресейв');
+    const link = add(details, 'a', 'presave', date && date <= today ? 'Страница релиза' : 'Пресейв');
     link.href = presave;
   }
   const error = add(card, 'p', 'error');
