@@ -57,37 +57,37 @@ window.releases = [
   {
     "id": 8,
     "title": "Коротит",
-    "date": "2027-01-08",
+    "date": null,
     "presave": ""
   },
   {
     "id": 16,
     "title": "Somebody idk",
-    "date": "2027-01-08",
+    "date": null,
     "presave": ""
   },
   {
     "id": 14,
     "title": "Not even dark",
-    "date": "2027-01-08",
+    "date": null,
     "presave": ""
   },
   {
     "id": 6,
     "title": "Бесконечное лето",
-    "date": "2027-01-15",
+    "date": null,
     "presave": ""
   },
   {
     "id": 12,
     "title": "Free it's not a freedom",
-    "date": "2027-01-15",
+    "date": null,
     "presave": ""
   },
   {
     "id": 13,
     "title": "Not a monster",
-    "date": "2027-01-15",
+    "date": null,
     "presave": ""
   },
   {
